@@ -12,8 +12,8 @@ Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [dr
 
 ## Penggunaan dan tanggung jawab
 
-- Silakan bagikan tautan resmi secara bertanggung jawab kepada rekan yang berwenang menggunakan HIS. Penyebaran tanpa kendali dapat mendorong perubahan pada HIS yang membuat skrip berhenti berfungsi. Gunakan tautan resmi agar rekan mendapat panduan dan versi terbaru.
-- Setiap pengguna bertanggung jawab memeriksa dan memastikan seluruh informasi yang dimasukkan benar sebelum melanjutkan, menyimpan, atau mengirim formulir. Skrip membantu pekerjaan administratif. Peran dan penilaian klinis tetap ada pada klinisi. Kreator tidak bertanggung jawab atas kesalahan input yang terjadi selama penggunaan skrip, sejauh diizinkan oleh ketentuan yang berlaku.
+- Silakan bagikan tautan resmi secara bertanggung jawab kepada rekan yang berwenang menggunakan HIS. **Penyebaran tanpa kendali dapat mendorong perubahan pada HIS yang membuat skrip berhenti berfungsi.** Gunakan tautan resmi agar rekan mendapat panduan dan versi terbaru.
+- Setiap pengguna bertanggung jawab memeriksa dan memastikan seluruh informasi yang dimasukkan benar sebelum melanjutkan, menyimpan, atau mengirim formulir. Skrip membantu pekerjaan administratif. Peran dan penilaian klinis tetap ada pada klinisi. **Kreator tidak bertanggung jawab atas kesalahan input yang terjadi selama penggunaan skrip, sejauh diizinkan oleh ketentuan yang berlaku.**
 
 ## Panduan instalasi
 
