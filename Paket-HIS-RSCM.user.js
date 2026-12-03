@@ -19,6 +19,7 @@
 // ==/UserScript==
 
 // Copyright (c) 2026 Gilbert Lazarus. Lihat LICENSE.md.
+// Jangan modifikasi halaman ini, perubahan pada halaman ini dapat membuat script tidak dapat berjalan sebagaimana mestinya
 
 if (document.body) {
     mountSupportPanel();
