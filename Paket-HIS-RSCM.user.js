@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Paket HIS RSCM
+// @name         Script HIS RSCM
 // @namespace    https://github.com/gilbertlazarus61/his-rscm-scripts
 // @version      1.0.4
 // @description  Panel Lab PK, Farmakologi Ranap, Resep Rajal, EMR dan Transfusi Darah.
@@ -330,7 +330,7 @@ const isHisModulePage = location.pathname.startsWith('/his/');
             '<button type="button" data-min aria-label="Minimalkan panel" aria-controls="lab-body" aria-expanded="true">&minus;</button>',
             '<button type="button" data-hide aria-label="Sembunyikan ke kanan bawah">&rsaquo;</button></header>',
             '<div class="body" id="lab-body"><label>Template pemeriksaan<select></select></label>',
-            '<button type="button" data-load>Muat template</button> ',
+            '<button type="button" data-load>Load</button> ',
             '<button type="button" data-sync>Sync</button> ',
             '<button type="button" data-reset>Reset form</button> ',
             '<button type="button" data-import hidden>Impor CSV</button>',
@@ -854,7 +854,7 @@ const isHisModulePage = location.pathname.startsWith('/his/');
             '<button type="button" data-min aria-label="Minimalkan" aria-controls="ranap-body" aria-expanded="true">−</button>',
             '<button type="button" data-hide aria-label="Sembunyikan ke kanan bawah">›</button></header>',
             '<div class="body" id="ranap-body"><label>Template resep<select></select></label>',
-            '<button type="button" data-load>Muat template</button> ',
+            '<button type="button" data-load>Load</button> ',
             '<button type="button" data-sync>Sync</button> ',
             '<button type="button" data-reset>X Reset form</button>',
             '<button type="button" data-import hidden>Impor CSV</button>',
@@ -1579,7 +1579,7 @@ const isHisModulePage = location.pathname.startsWith('/his/');
             '    <div class="body" id="actions">',
             '      <label>Template resep <select data-template></select></label>',
             '      <div class="toolbar">',
-            '        <button type="button" data-load>Muat template</button>',
+            '        <button type="button" data-load>Load</button>',
             '        <button type="button" data-sync>Sync</button>',
             '        <button type="button" data-reset>X Reset form</button>',
             '        <button type="button" data-import hidden>Impor CSV</button>',
