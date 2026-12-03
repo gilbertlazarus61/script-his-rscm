@@ -6,7 +6,7 @@ Paket ini menambahkan panel bantu untuk **Lab PK, Instruksi Farmakologi Ranap, R
 
 ## Dukung pengembang
 
-Dukungan bersifat sukarela. Panel **Dukung pengembang** tampil otomatis di kanan bawah saat Anda menggunakan HIS. Seret judul panel untuk memindahkannya. Klik **QRIS dan rekening** untuk membuka atau menutup rincian pembayaran. Panel tetap terlihat ketika rinciannya ditutup.
+Dukungan bersifat sukarela. Panel **Dukung pengembang** tampil otomatis di kanan bawah pada setiap tab yang membuka `hisfs.rscm.co.id`, termasuk halaman di luar menu EMR. Seret judul panel untuk memindahkannya. Klik **QRIS dan rekening** untuk membuka atau menutup rincian pembayaran. Panel tetap terlihat ketika rinciannya ditutup.
 
 Di dalam panel tersedia QRIS sementara dari Xendit atas nama **TUAN NYONYA**, serta rekening BCA dan BNI atas nama **Gilbert Lazarus**. Periksa nama penerima di aplikasi pembayaran sebelum mengirim dana. Anda juga dapat membuka rincian lewat **Tampermonkey → Dukung pengembang**.
 
