@@ -2,11 +2,11 @@
 
 Paket ini menambahkan panel bantu untuk **Lab PK, Instruksi Farmakologi Ranap, Resep Rajal, EMR, dan Transfusi Darah**. Panel akan muncul saat Anda membuka menu HIS yang sesuai.
 
-[Dukung pengembangan lewat QRIS BCA atau kirim masukan](#dukung-pengembang)
+[Dukung pengembangan lewat QRIS atau kirim masukan](#dukung-pengembang)
 
 ## Dukung pengembang
 
-Dukungan untuk pengembangan paket ini bersifat sukarela. Setelah QRIS BCA aktif, ajakan dukungan akan tampil satu kali di beranda HIS. Pilih **Ya** untuk menampilkan QRIS atau **Tidak** untuk menutup pop-up setelah 4 detik. Anda juga dapat membukanya kembali melalui **Tampermonkey → Dukung pengembang**.
+Dukungan untuk pengembangan paket ini bersifat sukarela. Ajakan dukungan tampil satu kali di beranda HIS. Pilih **Ya** untuk menampilkan QRIS sementara dari Xendit atas nama **TUAN NYONYA** atau **Tidak** untuk menutup pop-up setelah 4 detik. Periksa nama penerima di aplikasi pembayaran sebelum membayar. Anda juga dapat membukanya kembali melalui **Tampermonkey → Dukung pengembang**.
 
 Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [drgilbertlazarus@gmail.com](mailto:drgilbertlazarus@gmail.com). Bila melaporkan kendala, sertakan nama menu dan pesan yang muncul. Hapus informasi yang dapat mengidentifikasi pasien sebelum mengirim tangkapan layar atau contoh.
 
