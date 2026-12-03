@@ -47,10 +47,10 @@ Jika GitHub menampilkan **404**, periksa akun dan izin akses repositori. Jika ak
 | Menu HIS | Panel atau tombol |
 | --- | --- |
 | EMR | **SOAP Dokter**, **Laboratorium**, **Radiologi**, **Ambil data koding** |
-| CPOE Lab PK | **Muat template**, **Sync**, **Reset form** |
-| CPOE Instruksi Farmakologi Ranap | **Muat template**, **Sync**, **X Reset form** |
-| CPOE Resep Rajal | **Muat template**, **Sync**, **X Reset form** |
-| CPOE Transfusi Darah | **Prefill Transfusi → Terapkan** |
+| CPOE > Lab PK | **Load**, **Sync**, **Reset form** |
+| CPOE > Instruksi Farmakologi Ranap | **Load**, **Sync**, **X Reset form** |
+| CPOE > Resep Rajal | **Load**, **Sync**, **X Reset form** |
+| CPOE > Transfusi Darah | **Prefill Transfusi → Terapkan** |
 
 ### Menu EMR
 
