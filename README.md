@@ -30,27 +30,17 @@ Jika Tampermonkey sudah terInstall dan aktif, langsung ke langkah berikut.
 
 1. Di browser tempat Tampermonkey terInstall, masuk ke GitHub dengan akun yang sudah diberi akses ke repositori privat ini.
 2. Buka [**tautan pemasangan Paket HIS RSCM**](https://github.com/gilbertlazarus61/his-rscm-scripts/raw/refs/heads/main/Paket-HIS-RSCM.user.js), lalu klik **Install** pada layar Tampermonkey.
-3. Buka HIS. Jika halaman HIS sudah terbuka, muat ulang. Jika ada versi lama yang menjalankan fungsi yang sama, nonaktifkan versi lama agar panel tidak muncul ganda.
-
-#### Jika tautan langsung gagal
-
-Buka **Tampermonkey → Dashboard → Utilities**. Pada bagian **URL / Import from URL**, tempel alamat di bawah, lalu klik **Import** dan **Install**. Jika tab **Utilities** belum terlihat, pilih **Beginner** di **Settings → Config Mode**.
-
-```text
-https://github.com/gilbertlazarus61/his-rscm-scripts/raw/refs/heads/main/Paket-HIS-RSCM.user.js
-```
-
-Jika GitHub menampilkan **404**, periksa akun dan izin akses repositori. Jika akun Anda dapat membuka repositori tetapi pemasangan tetap gagal, hubungi pengembang dan sertakan pesan yang muncul. Gunakan tautan resmi yang sama untuk memperbarui paket.
+3. Buka HIS. Jika halaman HIS sudah terbuka, muat ulang
 
 ## Cara pakai di HIS
 
 | Menu HIS | Panel atau tombol |
 | --- | --- |
-| EMR | **SOAP Dokter**, **Laboratorium**, **Radiologi**, **Ambil data koding** |
+| EMR | **SOAP Dokter**, **Laboratorium**, **Radiologi**, **Ambil data CPOE Transfusi Darah**, **Ambil data koding** |
 | CPOE > Lab PK | **Load**, **Sync**, **Reset form** |
 | CPOE > Instruksi Farmakologi Ranap | **Load**, **Sync**, **X Reset form** |
 | CPOE > Resep Rajal | **Load**, **Sync**, **X Reset form** |
-| CPOE > Transfusi Darah | **Prefill Transfusi → Terapkan** |
+| CPOE > Transfusi Darah | **Prefill Transfusi (dari *clipboard* setelah *Ambil data CPOE Transfusi Darah*) → Terapkan** |
 
 ### Menu EMR
 
