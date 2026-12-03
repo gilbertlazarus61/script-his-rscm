@@ -14,7 +14,7 @@ Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [dr
 
 ## Penggunaan dan tanggung jawab
 
-- Bagikan tautan resmi secara bertanggung jawab kepada rekan yang berwenang menggunakan HIS. Perubahan pada tampilan atau alur HIS dapat membuat skrip berhenti berfungsi. Gunakan tautan resmi untuk mendapatkan panduan dan versi terbaru.
+- Penyebaran script secara luas dan tidak bertanggung jawab berpotensi memperingatkan tim IT RSCM sehingga memicu perubahan tampilan atau alur HIS, yang dapat membuat skrip berhenti berfungsi. Gunakan tautan resmi untuk mendapatkan panduan dan versi terbaru.
 - Pilih pasien dan kunjungan yang benar sebelum memakai panel. Periksa seluruh isian sebelum melanjutkan, menyimpan, atau mengirim formulir. Paket ini membantu pekerjaan administratif. Penilaian klinis dan tanggung jawab atas isian tetap berada pada pengguna. Kreator tidak bertanggung jawab atas kesalahan input, sejauh diizinkan oleh ketentuan yang berlaku.
 
 ## Panduan instalasi
@@ -108,4 +108,4 @@ Script ini secara otomatis mematikan fitur *Penguncian HIS* setiap beberapa meni
 
 ## Hak cipta dan izin penggunaan
 
-© 2026 Gilbert Lazarus. Anda dapat memasang dan menggunakan paket sesuai [izin penggunaan](LICENSE.md). Repositori ini privat dan hanya dapat diakses oleh pengguna yang telah diberi akses.
+© 2026 Gilbert Lazarus. Anda dapat memasang dan menggunakan paket sesuai [izin penggunaan](LICENSE.md). Penyebaran script secara luas dan tidak bertanggung jawab berpotensi memperingatkan tim IT RSCM sehingga memicu perubahan tampilan atau alur HIS, yang dapat membuat skrip berhenti berfungsi. Gunakan tautan resmi untuk mendapatkan panduan dan versi terbaru.
