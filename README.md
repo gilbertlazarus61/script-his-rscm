@@ -2,6 +2,8 @@
 
 Paket ini menambahkan panel bantu untuk **Lab PK, Instruksi Farmakologi Ranap, Resep Rajal, EMR, dan Transfusi Darah**. Cukup pasang satu berkas. Panel akan muncul saat Anda membuka menu HIS yang sesuai.
 
+[Dukung pengembangan lewat QRIS BCA atau kirim masukan](#dukung-pengembang)
+
 ## Cara pasang
 
 ### 1. Pasang Tampermonkey
@@ -13,11 +15,16 @@ Sudah memakai Tampermonkey? Langsung lanjut ke langkah berikut.
 
 ### 2. Pasang paket HIS
 
-1. Masuk ke GitHub dengan akun yang diberi akses ke repositori ini. Buka [**Pasang Paket HIS RSCM**](https://github.com/gilbertlazarus61/his-rscm-scripts/raw/refs/heads/main/Paket-HIS-RSCM.user.js).
-2. Jika Tampermonkey menampilkan halaman pemasangan, klik **Install**. Jika yang tampil adalah kode, buka [halaman berkas paket](Paket-HIS-RSCM.user.js), klik **Download raw file**, lalu buka **Tampermonkey → Dashboard → Utilities → Import from file**. Pilih berkas `Paket-HIS-RSCM.user.js` dan konfirmasi pemasangan.
-3. Jika sebelumnya Anda memasang skrip HIS satu per satu, matikan versi lama yang fungsinya sama di **Tampermonkey → Dashboard**. Buka HIS seperti biasa. Bila HIS sudah terbuka, muat ulang halamannya.
+1. Masuk ke GitHub di browser yang sama dengan Tampermonkey. Gunakan akun yang sudah diberi akses ke repositori ini.
+2. Buka **Tampermonkey → Dashboard → Utilities**. Pada bagian **URL / Import from URL**, tempel alamat di bawah, lalu klik **Import** dan **Install**. Jika tab **Utilities** belum terlihat, pilih **Beginner** di **Settings → Config Mode**.
 
-Untuk memasang versi baru, ulangi langkah 1–2. GitHub dapat menampilkan halaman 404 jika Anda belum masuk atau belum diberi akses.
+   ```text
+   https://github.com/gilbertlazarus61/his-rscm-scripts/raw/refs/heads/main/Paket-HIS-RSCM.user.js
+   ```
+
+3. Jika Anda masih memakai skrip HIS lama dengan fungsi yang sama, matikan skrip tersebut di dasbor Tampermonkey, lalu muat ulang HIS.
+
+Jika impor gagal meski sudah masuk ke GitHub, coba buka [tautan pemasangan resmi](https://github.com/gilbertlazarus61/his-rscm-scripts/raw/refs/heads/main/Paket-HIS-RSCM.user.js) langsung di tab browser yang sama. Klik **Install** jika Tampermonkey menampilkan layar pemasangan. Jika GitHub menampilkan 404, periksa apakah akun Anda sudah diberi akses. Jika akun sudah bisa membuka repositori tetapi Tampermonkey tetap gagal mengambil skrip, hubungi pengembang. Untuk memasang versi terbaru, gunakan kembali tautan resmi yang sama.
 
 ## Cara pakai di HIS
 
@@ -63,8 +70,14 @@ Gunakan **X Reset form** jika ingin mengosongkan baris obat di formulir yang sed
 
 ### Transfusi Darah
 
-1. Buka tahap pertama formulir **Transfusi Darah**, lalu cari panel **Prefill Transfusi** di kiri bawah.
-2. Tempel teks dengan label berikut. Isi dengan data pasien yang benar, gunakan jumlah trombosit absolut, dan cocokkan nama DPJP dengan daftar di HIS.
+1. Buka **EMR** pasien, lalu klik **Ambil data CPOE Transfusi Darah** jika tombol itu tersedia pada panel EMR Anda.
+2. Buka **CPOE → Transfusi Darah** dan pastikan pasien serta kunjungannya sesuai.
+3. Tempel hasil salinan ke panel **Prefill Transfusi** di kiri bawah.
+4. Klik **Terapkan**.
+5. Pastikan semua informasi benar. Lengkapi kolom wajib sesuai data pasien yang sebenarnya.
+6. Klik **Lanjut**, lalu isi keperluan transfusi darah di HIS.
+
+Jika panel EMR Anda hanya menampilkan **Ambil data koding**, tombol tersebut menyalin rekap koding. Siapkan data transfusi secara manual dengan format di bawah, lalu lanjutkan dari langkah 2. Gunakan jumlah trombosit absolut dan nama lengkap DPJP sesuai daftar di HIS.
 
    ```text
    Diagnosis (Naratif):
@@ -75,8 +88,6 @@ Gunakan **X Reset form** jika ingin mengosongkan baris obat di formulir yang sed
    Berat Badan (kg): [angka dalam kg]
    Nama DPJP: [nama sesuai daftar di HIS]
    ```
-
-3. Klik **Terapkan**. Periksa isian, lalu isi alasan transfusi, riwayat, waktu pengambilan sampel, petugas, dan kolom lain sesuai data sebenarnya. Lanjutkan melalui tombol bawaan HIS.
 
 ### Penguncian saat HIS tidak aktif
 
@@ -90,7 +101,14 @@ Jika HIS mengunci sesi, buka kembali dengan akun Anda melalui layar resmi HIS. H
 
 ## Dukung pengembang
 
-Dukungan bersifat sukarela. Tautan pembayaran akan dicantumkan setelah tujuan pembayaran terverifikasi. [Trakteer](https://trakteer.id/) adalah opsi untuk pembayaran menggunakan QRIS.
+Dukungan untuk pengembangan paket ini bersifat sukarela. Setelah QRIS BCA aktif, ajakan dukungan akan tampil satu kali di beranda HIS. Pilih **Ya** untuk menampilkan QRIS atau **Tidak** untuk menutup pop-up setelah 4 detik. Anda juga dapat membukanya kembali melalui **Tampermonkey → Dukung pengembang**.
+
+Untuk saran dan masukan, hubungi [WhatsApp Gilbert Lazarus](https://wa.me/628159896965) atau [drgilbertlazarus@gmail.com](mailto:drgilbertlazarus@gmail.com). Bila melaporkan kendala, sertakan nama menu dan pesan yang muncul. Hapus informasi yang dapat mengidentifikasi pasien sebelum mengirim tangkapan layar atau contoh.
+
+## Penggunaan dan tanggung jawab
+
+- Silakan bagikan tautan resmi secara bertanggung jawab kepada rekan yang berwenang menggunakan HIS. Penyebaran tanpa kendali dapat mendorong perubahan pada HIS yang membuat skrip berhenti berfungsi. Gunakan tautan resmi agar rekan mendapat panduan dan versi terbaru.
+- Setiap pengguna bertanggung jawab memeriksa dan memastikan seluruh informasi yang dimasukkan benar sebelum melanjutkan, menyimpan, atau mengirim formulir. Skrip membantu pekerjaan administratif. Peran dan penilaian klinis tetap ada pada klinisi. Kreator tidak bertanggung jawab atas kesalahan input yang terjadi selama penggunaan skrip, sejauh diizinkan oleh ketentuan yang berlaku.
 
 ## Hak cipta dan izin penggunaan
 

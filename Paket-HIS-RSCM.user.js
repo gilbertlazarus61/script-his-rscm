@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Paket HIS RSCM
 // @namespace    https://github.com/gilbertlazarus61/his-rscm-scripts
-// @version      1.0.0
+// @version      1.0.1
 // @description  Panel Lab PK, Farmakologi Ranap, Resep Rajal, EMR dan Transfusi Darah.
 // @author       Gilbert Lazarus
 // @match        http://hisfs.rscm.co.id/his/*
@@ -2653,16 +2653,18 @@
     refresh();
 })();
 
-// Dukungan opsional. Isi hanya dengan tujuan pembayaran yang sudah diverifikasi.
+// Dukungan opsional melalui gambar QRIS statis Merchant BCA.
 (() => {
     'use strict';
 
-    const trakteerUrl = '';
-    const qrisImage = ''; // Gambar QRIS resmi dalam format data:image/png;base64,...
-    if (!trakteerUrl && !qrisImage) return;
+    const qrisImage = ''; // Gambar resmi dari Merchant BCA, disimpan sebagai data URL.
+    if (!qrisImage) return;
+
+    const seenKey = 'rscm-support-home-prompt-shown';
+    const isHome = !location.search && /^\/his\/(?:index\.php)?$/.test(location.pathname);
 
     let dialog;
-    GM_registerMenuCommand('Dukung pengembang', () => {
+    function openSupport() {
         if (dialog?.open) {
             dialog.focus();
             return;
@@ -2670,7 +2672,8 @@
 
         dialog = document.createElement('dialog');
         dialog.setAttribute('aria-label', 'Dukung pengembang');
-        dialog.style.cssText = 'max-width:min(360px,85vw);padding:20px;border:1px solid #a8b3c0;border-radius:12px;font:16px system-ui;color:#142837;background:white';
+        dialog.tabIndex = -1;
+        dialog.style.cssText = 'position:fixed;inset:auto 16px 16px auto;margin:0;z-index:2147483647;max-width:min(350px,calc(100vw - 32px));padding:18px;border:1px solid #a8b3c0;border-radius:12px;box-shadow:0 4px 20px #12203435;font:16px system-ui;color:#142837;background:white';
         const message = document.createElement('p');
         message.textContent = 'Mau mendukung pengembangan skrip ini?';
         message.setAttribute('role', 'status');
@@ -2699,33 +2702,30 @@
         });
 
         yes.addEventListener('click', () => {
-            message.textContent = qrisImage ? 'Pindai QRIS dari aplikasi pembayaran Anda.' : 'Buka halaman dukungan dan pilih QRIS saat membayar.';
+            message.textContent = 'Pindai QRIS dengan aplikasi bank atau dompet digital Anda. Periksa nama penerima sebelum membayar.';
             const close = document.createElement('button');
             close.type = 'button';
             close.textContent = 'Tutup';
             close.addEventListener('click', () => dialog.close());
             actions.replaceChildren(close);
 
-            if (qrisImage) {
-                const image = document.createElement('img');
-                image.src = qrisImage;
-                image.alt = 'Kode QRIS untuk mendukung Gilbert Lazarus';
-                image.style.cssText = 'display:block;width:min(260px,100%);height:auto;margin:12px auto';
-                dialog.insertBefore(image, actions);
-            }
-
-            if (trakteerUrl) {
-                const link = document.createElement('a');
-                link.href = trakteerUrl;
-                link.target = '_blank';
-                link.rel = 'noopener noreferrer';
-                link.textContent = 'Buka Trakteer';
-                actions.prepend(link);
-            }
+            const image = document.createElement('img');
+            image.src = qrisImage;
+            image.alt = 'Kode QRIS BCA untuk mendukung Gilbert Lazarus';
+            image.style.cssText = 'display:block;width:min(260px,100%);height:auto;margin:12px auto';
+            dialog.insertBefore(image, actions);
             close.focus();
         });
 
         document.body.append(dialog);
-        dialog.showModal();
-    });
+        const previouslyFocused = document.activeElement;
+        dialog.show();
+        if (dialog.contains(document.activeElement)) previouslyFocused?.focus();
+    }
+
+    GM_registerMenuCommand('Dukung pengembang', openSupport);
+    if (isHome && !document.hidden && !document.querySelector('#patient_fullname, #dv_newOrder, input[type="password"]') && !GM_getValue(seenKey, false)) {
+        openSupport();
+        GM_setValue(seenKey, true);
+    }
 })();
