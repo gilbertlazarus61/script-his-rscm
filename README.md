@@ -29,7 +29,7 @@ Jika Tampermonkey sudah terInstall dan aktif, langsung ke langkah berikut.
 ### 2. Install Paket HIS RSCM
 
 1. Di browser tempat Tampermonkey terInstall, masuk ke GitHub dengan akun yang sudah diberi akses ke repositori privat ini.
-2. Buka [**tautan pemasangan Paket HIS RSCM**](https://github.com/gilbertlazarus61/his-rscm-scripts/raw/refs/heads/main/Paket-HIS-RSCM.user.js), lalu klik **Install** pada layar Tampermonkey.
+2. Buka [**tautan pemasangan Script HIS RSCM**](https://github.com/gilbertlazarus61/his-rscm-scripts/raw/refs/heads/main/Paket-HIS-RSCM.user.js), lalu klik **Install** pada layar Tampermonkey.
 3. Buka HIS. Jika halaman HIS sudah terbuka, muat ulang
 
 ## Cara pakai di HIS
