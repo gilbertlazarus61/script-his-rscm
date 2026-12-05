@@ -1841,9 +1841,9 @@ function mountSupportPanel() {
         <section id="support-content">
             <header>
                 <strong>Dukung pengembang</strong>
-                <button type="button" class="hide">Sembunyikan</button>
+                <button type="button" class="hide">-</button>
             </header>
-            <p>Dukung pengembang via <a href="https://trakteer.id/gilbert_lazarus" target="_blank" rel="noopener noreferrer">Trakteer</a> jika Anda menyukai konten ini. Dukungan bersifat sukarela dan akan digunakan untuk pengembangan konten ini.</p>
+            <p>Dukung pengembang via <a href="https://trakteer.id/gilbert_lazarus/tip" target="_blank" rel="noopener noreferrer">Trakteer</a> jika Anda menyukai konten ini.</p>
         </section>
     `;
     const tab = root.querySelector('.tab');
