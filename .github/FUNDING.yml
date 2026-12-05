@@ -10,6 +10,6 @@ liberapay: # Replace with a single Liberapay username
 issuehunt: # Replace with a single IssueHunt username
 lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry
 polar: # Replace with a single Polar username
-buy_me_a_coffee: https://trakteer.id/gilbert_lazarus/tip
+buy_me_a_coffee: # Replace with buy_me_a_coffee username
 thanks_dev: # Replace with a single thanks.dev username
-custom: Dukungan juga dapat diberikan langsung melalui rekening berikut: BCA 0680165891 a/n Gilbert Lazarus atau BNI 3070099903 a/n Gilbert Lazarus
+custom: ["https://trakteer.id/gilbert_lazarus/tip"]
