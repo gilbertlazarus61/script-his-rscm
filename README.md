@@ -6,11 +6,11 @@ Paket ini menambahkan panel bantu untuk **CPOE Laboratorium PK, CPOE Resep Rajal
 
 Dukung pengembang via [Trakteer](https://trakteer.id/gilbert_lazarus/tip) jika Anda menyukai konten ini. Dukungan bersifat sukarela dan akan digunakan untuk pengembangan konten ini.
 
-Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [drgilbertlazarus@gmail.com](mailto:drgilbertlazarus@gmail.com). Saat melaporkan kendala, sebutkan menu yang dibuka dan pesan yang muncul. Hapus informasi yang dapat mengidentifikasi pasien dari tangkapan layar atau contoh yang Anda kirim.
+Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [drgilbertlazarus@gmail.com](mailto:drgilbertlazarus@gmail.com). Saat melaporkan kendala, sebutkan menu yang dibuka dan pesan yang muncul.
 
 ## Penggunaan dan tanggung jawab
 
-- Penyebaran script secara luas dan tidak bertanggung jawab berpotensi memperingatkan tim IT RSCM sehingga memicu perubahan tampilan atau alur HIS, yang dapat membuat skrip berhenti berfungsi. Gunakan tautan resmi untuk mendapatkan panduan dan versi terbaru.
+- Penyebaran script secara luas dan tidak bertanggung jawab berpotensi memperingatkan tim IT sehingga memicu perubahan tampilan atau alur HIS, yang dapat membuat skrip berhenti berfungsi. Gunakan tautan resmi untuk mendapatkan panduan dan versi terbaru.
 - Pilih pasien dan kunjungan yang benar sebelum memakai panel. Periksa seluruh isian sebelum melanjutkan, menyimpan, atau mengirim formulir. Paket ini membantu pekerjaan administratif. Penilaian klinis dan tanggung jawab atas isian tetap berada pada pengguna. Kreator tidak bertanggung jawab atas kesalahan input, sejauh diizinkan oleh ketentuan yang berlaku.
 
 ## Panduan instalasi
