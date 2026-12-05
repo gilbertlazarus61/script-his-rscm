@@ -48,15 +48,15 @@ Klik **Sync** jika ingin mengambil daftar template terbaru. **Reset form** mengh
 
 1. Buka **CPOE**, pilih **Instruksi Farmakologi Ranap** dan siapkan formulir obat nonracikan untuk kunjungan yang aktif.
 2. Jika daftar template masih kosong, klik **Sync**. Pilih template, klik **Load**, lalu tunggu sampai panel menampilkan hasil.
-3. Periksa kolom **Approve By** dan pilih opsi yang sesuai dengan instruksi DPJP.
-4. Periksa obat, dosis, frekuensi, rute, depo, dan DPJP. Lengkapi kolom wajib yang masih kosong, tanggapi dialog HIS jika muncul, lalu klik **Kirim** di HIS.
+3. Skrip secara otomatis akan mengubah *Approve By* menjadi **BY PHONE DPJP**. Pastikan kolom **Approve By** sudah berubah.
+4. Periksa obat, dosis, frekuensi, dan rute. Lengkapi kolom wajib yang masih kosong, tanggapi dialog HIS jika muncul, lalu klik **Kirim** di HIS.
 
 Gunakan **X Reset form** jika ingin mengosongkan baris obat di formulir yang sedang dibuka.
 
 ### Menu CPOE - Resep Rajal
 
 1. Buka **CPOE**, pilih **Resep Baru**, lalu klik **Resep Baru**.
-2. Sesuaikan setting resep, centang manual jika *Resep Cito* atau *Resep Pulang*.
+2. Sesuaikan setting resep, centang **manual** jika *Resep Cito* atau *Resep Pulang*.
 3. Klik **Lanjut** sampai kolom **Obat** muncul. Jika form masih belum benar, maka tombol **Load** akan berwarna abu-abu dan tidak bisa diklik.
 4. Di panel Paket Resep, klik **Sync** jika daftar template masih kosong. Pilih template, lalu klik **Load**.
 5. Tinjau obat yang ditambahkan atau diperbarui di draf. Periksa jumlah, dosis, aturan pakai, stok, dan catatan resep. Setelah sesuai, klik **Kirim** di HIS.
@@ -65,7 +65,7 @@ Gunakan **X Reset form** jika ingin mengosongkan baris obat di formulir yang sed
 
 ### Cut, copy, dan paste
 
-Gunakan pintasan bawaan browser pada kolom yang mendukungnya. Di Windows, tekan **Ctrl+X** untuk memotong, **Ctrl+C** untuk menyalin, atau **Ctrl+V** untuk menempel.
+Gunakan pintasan bawaan browser pada kolom yang mendukungnya. Di Windows, tekan **Ctrl+X** untuk memotong, **Ctrl+C** untuk menyalin, atau **Ctrl+V** untuk menempel. Script ini ditujukan untuk mem-bypass penggunaan ekstensi untuk menyalakan dan mematikan Javascript.
 
 ## Hak cipta dan izin penggunaan
 
