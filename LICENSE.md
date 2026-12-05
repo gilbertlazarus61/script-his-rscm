@@ -6,4 +6,4 @@ Pengguna yang memperoleh akses ke repositori resmi ini diizinkan mengunduh, mema
 
 Kecuali diizinkan oleh hukum yang berlaku atau disetujui secara tertulis oleh pemegang hak cipta, pengguna tidak diizinkan memodifikasi kode, menghapus pemberitahuan hak cipta, menjual, memublikasikan ulang, atau mendistribusikan salinan kode maupun paket instalasi kepada pihak lain, termasuk melalui repositori, grup percakapan, atau situs lain. Tautan ke repositori resmi boleh dibagikan.
 
-Repositori resmi adalah https://github.com/gilbertlazarus61/his-rscm-scripts.
+Repositori resmi adalah https://github.com/gilbertlazarus61/script-his-rscm.
