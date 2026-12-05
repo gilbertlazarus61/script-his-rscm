@@ -2,13 +2,9 @@
 
 Paket ini menambahkan panel bantu untuk **CPOE Laboratorium PK, CPOE Resep Rajal, dan CPOE Instruksi Farmakologis Ranap**. Panel untuk tiap fitur muncul saat Anda membuka menu HIS yang sesuai.
 
-[Dukung pengembangan atau kirim masukan](#dukung-pengembang)
-
 ## Dukung pengembang
 
-Dukung pengembang via [Trakteer](https://trakteer.id/gilbert_lazarus) jika Anda menyukai konten ini. Dukungan bersifat sukarela dan akan digunakan untuk pengembangan konten ini.
-
-Panel **Dukung pengembang** tampil otomatis di kanan bawah saat halaman `hisfs.rscm.co.id` dimuat. Klik **Sembunyikan** untuk menciutkan panel ke pojok kanan bawah. Arahkan kursor ke tombol **Dukung pengembang** untuk melihat panel kembali. Pada layar sentuh, ketuk tombol tersebut untuk membukanya.
+Dukung pengembang via [Trakteer](https://trakteer.id/gilbert_lazarus/tip) jika Anda menyukai konten ini. Dukungan bersifat sukarela dan akan digunakan untuk pengembangan konten ini.
 
 Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [drgilbertlazarus@gmail.com](mailto:drgilbertlazarus@gmail.com). Saat melaporkan kendala, sebutkan menu yang dibuka dan pesan yang muncul. Hapus informasi yang dapat mengidentifikasi pasien dari tangkapan layar atau contoh yang Anda kirim.
 
@@ -26,7 +22,7 @@ Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [dr
 
 Jika Tampermonkey sudah aktif, langsung ke langkah berikut.
 
-### 2. Install Paket HIS RSCM
+### 2. Install Script HIS RSCM
 
 1. Di browser yang sudah memiliki Tampermonkey, masuk ke GitHub dengan akun yang sudah diberi akses ke repositori privat ini.
 2. Buka [**tautan Install Script HIS RSCM**](https://github.com/gilbertlazarus61/script-his-rscm/raw/refs/heads/main/Paket-HIS-RSCM.user.js), lalu klik **Install** pada layar Tampermonkey.
