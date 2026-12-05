@@ -1,0 +1,182 @@
+Nama Template,Kode Obat,Nama Obat,Numero,Frekuensi,Dosis,Rute,Instruksi Tambahan,Instruksi Lain,Bila Perlu,Alasan lain,Catatan,Check
+Pasbar Poli,MDVx016963,SPUIT 5 CC HD NIPRO,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pasbar Poli,MDVx002087,INTRAFIX SAFE SET,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pasbar Poli,MDVx031285,AXIMED THREE WAY WITH EXTENTION,2,2 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Pasbar Poli,MDVx001930,LEUKOMED IV FILM,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pasbar Poli,MDVx002099,VASOFIX NO 20,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pasbar Poli,MDVx001128,VASOFIX NO 22,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+BMP,MDVx000731,OBJECK GLASS 76 X 26 MM PROSTED SEAL BRAND 7105,3,1 kali,3,,- Pilih Instruksi -,,,,,TRUE
+BMP,MDVx029984,VACUTAINER 3K EDTA 3.0 ML AYESET,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+BMP,MDVx001682,"SARUNG TANGAN GAMEX NO 6,5",1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+BMP,MDVx001737,SARUNG TANGAN GAMEX NO 7,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+BMP,MDVx001733,SPUIT 20 CC BD,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+BMP,MDVx016963,SPUIT 5 CC HD NIPRO,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+BMP,DRx0016365,"LIDOCAIN SOLUTION, INJECTION 2 %/2 ML",5,1 kali,2,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+BMP,MDVx016966,KASSA KECIL STERIL HD NIPRO,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+Bowel Prep,DRx0010167,DEXTROSE OTSUKA 500 ML INFUSION 10 %WV,1,1 kali per hari,500,IV(INFUSION),- Pilih Instruksi -,,,,Bowel Prep,FALSE
+Bowel Prep,DRx0020850,"SODIUM PHOSPHATE (gen) 133 ML SOLUTION, ENEMA 19 GM; 7 GM",1,1 kali per hari,133,RECTAL,- Pilih Instruksi -,,,,Bowel Prep,FALSE
+Bowel Prep,DRx0017694,"BISACODYL TABLET, FILM COATED 5 MG",4,2 kali per hari,10,ORAL,- Pilih Instruksi -,,,,Bowel Prep,FALSE
+Bowel Prep,SBx0000151,"PEG RSCM POWDER, FOR ORAL SOLUTION 118 GM; 11.370 GM",1,1 kali per hari,1,ORAL,- Pilih Instruksi -,,,,Bowel Prep,TRUE
+Bronkoskopi,MDVx031444,"SINGLE USE THIN GUIDE SHEATH KIT K - 201 (GUIDE SHEATH, BIOPSY FORCEPS, CYTOLOGY BRUSH) WC 2.0 mm",1,1 kali,1,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,PKX00900,PAKET BRONKOSKOPI : 1 buah,1,1 kali,1,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,MDVx000745,POT URINE STERIL 60 ML PLASTIK,3,1 kali,3,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,MDVx002031,POT 200 ML,3,1 kali,3,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,MDVx001233,MUCUS EXTRACTOR FR 10,5,1 kali,5,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,MDVx017048,MUCUS BRONCHOS 40 ML DISPOSIBLE,2,1 kali,2,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,MDVx017345,MASKER N95 1860 - 3M,5,1 kali,5,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,MDVx027332,SURGICAL GOWN WITH SET IN SLEEV XL,1,1 kali,1,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+Bronkoskopi,MDVx019620,SURGICAL GOWN WITH SET IN SLEEV L,4,1 kali,4,,- Pilih Instruksi -,,,,Pro bronkoskopi,TRUE
+CKD,DRx0008948,CALCIUM CARBONATE (CACO3) PRODUKSI RSCM CAPSULE 500 MG,9,3 kali per hari,500,ORAL,- Pilih Instruksi -,,,,,FALSE
+CKD,DRx0016393,VITAMIN B12 TABLET 50 MCG,6,2 kali per hari,50,ORAL,- Pilih Instruksi -,,,,,FALSE
+CKD,DRx0010188,ACID FOLIC TABLET 1 MG,3,1 kali per hari,1,ORAL,- Pilih Instruksi -,,,,,FALSE
+CKD,DRx0009342,NATRIUM BIKARBONAT (BICNAT) CAPSULE 500 MG,9,3 kali per hari,500,ORAL,- Pilih Instruksi -,,,,,FALSE
+CVC,PKX00779,PAKET CVC CERTOFIX TRIO V720,1,1 kali,1,,- Pilih Instruksi -,,,,,
+CVC,MDVx002170,MEDIFIX TABUNG,1,1 kali,1,,- Pilih Instruksi -,,,,,
+CVC,DRx0015508,"LIDOCAIN COMPOSITUM SOLUTION, INJECTION 2 %",2,1 kali,2,,- Pilih Instruksi -,,,,,
+CVC,MDVx000359,SILKAM 2 - 0 HR 26,1,1 kali,1,,- Pilih Instruksi -,,,,,
+CVC,MDVx001749,TEGADERM 1626 10X12 CM,1,1 kali,1,,- Pilih Instruksi -,,,,,
+CVC,MDVx002088,IV CATHETER NO 18 SHORT TERUMO,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx001737,SARUNG TANGAN GAMEX NO 7,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx001682,"SARUNG TANGAN GAMEX NO 6,5",1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx002063,"SARUNG TANGAN GAMEX NO 7,5",1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx011951,KASA KECIL STERIL 5 X 6 ISI 5 ISP,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx010384,KASA BESAR STERIL 10 X 12 ISI 10 LEMBAR ISP,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx001793,SPUIT 5 CC TERUMO,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx031072,SPUIT 3 CC DONASI,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx000162,TRANSOFIX,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,DRx0010076,NATRIUM KLORIDA ( NACL ) OTSU 500 ML INFUSION 0.9 %WV,1,1 kali,500,,- Pilih Instruksi -,,,,,FALSE
+CVC,DRx0010134,NATRIUM KLORIDA ( NACL ) ECOSOL/B BRAUN 100 ML INFUSION 0.9 %WV,1,1 kali,100,,- Pilih Instruksi -,,,,,FALSE
+CVC,MDVx001178,ELECTRODA ECG DEWASA,5,1 kali,5,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx033665,CANULA NASAL OKSIGEN ADULT NOUSMED,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,DRx0018135,CHLORHEXIDIN RSCM 30 ML SOLUTION 4 %WV,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,DRx0014987,IODIN POVIDON RSCM 10 ML SOLUTION 10 %,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,MDVx036154,OPTHALMIC DRAPE LASIK 30X40 CM L-ED-0102 HOGY,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC,PKx00218,PAKET R. LUKA/AFF HECTING/GV,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx032322,IV CATHETER NO 16 ABBOCATH-T,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,DRx0010058,"HEPARINE SODIUM 5 ML SOLUTION, INJECTION 5000 UNT/1 ML",1,1 kali,1,INTRAVENOUS,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,DRx0015508,"LIDOCAIN COMPOSITUM SOLUTION, INJECTION 2 %",2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx000364,SILKAM 3 - 0 HR 26,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx001922,LEUKOMED IV 5.8 X 8,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx031285,AXIMED THREE WAY WITH EXTENTION,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx024996,IV CATHETER NO 16 LONG,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx002561,IV CATHETER NO 18 LONG TERUMO,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx001737,SARUNG TANGAN GAMEX NO 7,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx001682,"SARUNG TANGAN GAMEX NO 6,5",1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx002063,"SARUNG TANGAN GAMEX NO 7,5",1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx011951,KASA KECIL STERIL 5 X 6 ISI 5 ISP,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx010384,KASA BESAR STERIL 10 X 12 ISI 10 LEMBAR ISP,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx001793,SPUIT 5 CC TERUMO,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx031072,SPUIT 3 CC DONASI,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,MDVx000162,TRANSOFIX,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+CVC femoral,DRx0010076,NATRIUM KLORIDA ( NACL ) OTSU 500 ML INFUSION 0.9 %WV,1,1 kali,500,IV(INFUSION),- Pilih Instruksi -,,,,,FALSE
+CVC femoral,DRx0010134,NATRIUM KLORIDA ( NACL ) ECOSOL/B BRAUN 100 ML INFUSION 0.9 %WV,1,1 kali,100,IV(INFUSION),- Pilih Instruksi -,,,,,FALSE
+CVC femoral,MDVx002087,INTRAFIX SAFE SET,1,1 kali,100,,- Pilih Instruksi -,,,,,FALSE
+CVC femoral,PKX00779,PAKET CVC CERTOFIX TRIO V720,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Dobutamin,MDVx009455,VASOFIX SAFETY 18,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Dobutamin,MDVx036703,THREE WAY STOPCOCK TOP POINT,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Dobutamin,MDVx001542,PERFUSOR TUBING WHITE,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Dobutamin,DRx0015526,NATRIUM KLORIDA ( NACL ) OTSU 25 ML INFUSION 0.9 %WV,1,1 kali per hari,1,IV(INFUSION),- Pilih Instruksi -,,,,,TRUE
+Dobutamin,MDVx064711,SPUIT 50 CC TOP POINT,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Dobutamin,DRx0018309,"DOBUTamin HYDROCHLORIDE SOLUTION, INJECTION 250 MG/20 ML",1,1 kali per hari,250,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Furosemide Drip,MDVx001728,SPUIT 10 CC BD,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,
+Furosemide Drip,MDVx036703,THREE WAY STOPCOCK TOP POINT,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,
+Furosemide Drip,MDVx001542,PERFUSOR TUBING WHITE,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,
+Furosemide Drip,DRx0016476,"FUROSEMID SOLUTION, INJECTION 20 MG/2 ML",6,6 kali per hari,120,INTRAVENOUS,- Pilih Instruksi -,,,,,
+GV,DRx0010134,NATRIUM KLORIDA ( NACL ) ECOSOL/B BRAUN 100 ML INFUSION 0.9 %WV,2,1 kali,100,IV(INFUSION),- Pilih Instruksi -,,,,,FALSE
+GV,MDVx001682,"SARUNG TANGAN GAMEX NO 6,5",1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+GV,MDVx001737,SARUNG TANGAN GAMEX NO 7,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+GV,DRx0016170,IODIN POVIDON RSCM 60 ML SOLUTION 10 %WV,1,1 kali,60,,- Pilih Instruksi -,,,,,FALSE
+GV,MDVx016966,KASSA KECIL STERIL HD NIPRO,3,1 kali,3,,- Pilih Instruksi -,,,,,TRUE
+GV,MDVx029294,ALKOHOL SWAB CHG 70 % VV ACTICARE,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+GV,MDVx000162,TRANSOFIX,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Heparin,MDVx001542,PERFUSOR TUBING WHITE,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Heparin,MDVx001723,SPUIT 1 CC INSULIN 100 BD,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Heparin,MDVx001792,SPUIT 30 CC TERUMO,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Heparin,DRx0010134,NATRIUM KLORIDA ( NACL ) ECOSOL/B BRAUN 100 ML INFUSION 0.9 %WV,2,1 kali per hari,100,IV(INFUSION),- Pilih Instruksi -,,,,,FALSE
+Heparin,DRx0010058,"HEPARINE SODIUM 5 ML SOLUTION, INJECTION 5000 UNT/1 ML",1,1 kali per hari,5000,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Hiperkalemia,DRx0010168,"DEXTROSE OTSUKA 25 ML SOLUTION, INJECTION 40 %WV",2,1 kali per hari,50,,,,,,,FALSE
+Hiperkalemia,MDVx001796,SPUIT 50 CC NIPRO,1,1 kali per hari,1,,,,,,,TRUE
+Hiperkalemia,MDVx001147,NEEDLE NO 18 TERUMO,1,1 kali per hari,1,,,,,,,TRUE
+Hiperkalemia,DRx0020527,"INSULIN ASPART (gen) 3 ML SOLUTION, INJECTION 100 UNT/1 ML",1,1 kali per hari,1,,,,,,,TRUE
+Hiperkalemia,MDVx001160,PEN NEEDLE 31 GA BD,1,1 kali per hari,1,,,,,,,TRUE
+Hipoglikemia,Rx0010168,"DEXTROSE OTSUKA 25 ML SOLUTION, INJECTION 40 %WV",2,1 kali,50,IV(INFUSION),- Pilih Instruksi -,,,,,FALSE
+Hipoglikemia,MDVx001796,SPUIT 50 CC NIPRO,1,1 kali,1,INTRAVENOUS,- Pilih Instruksi -,,,,,TRUE
+Intubasi,MDVx001728,SPUIT 10 CC BD,4,1 kali,4,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,MDVx016963,SPUIT 5 CC HD NIPRO,2,1 kali,2,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,MDVx016477,HME WITH OXYGEN TUBING,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,MDVx003895,BREATHING CIRCUIT ADULT DISPOSIBLE DONASI,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,DRx0016469,"EPHEdrine SOLUTION, INJECTION 50 MG/ML",1,1 kali,50,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Intubasi,MDVx003940,ETT WITH CUFF NO 7.5 REMEDI,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,MDVx022580,GUEDEL NO 4 BESMED 100 MM,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,MDVx022305,SUCTION CATHETER NO 14 COSMOMED,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,MDVx033512,SUCTION CONNECTING TUBE WITH YANKAUER ONEMED,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Intubasi,DRx0019920,"FENTANYL SOLUTION, INJECTION 500 MCG/10 ML",2,1 kali,1000,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Intubasi,DRx0019469,"MIDAZOLAM 3 ML SOLUTION, INJECTION 15 MG/3 ML",1,1 kali,15,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Intubasi,DRx0018554,"ROCURONIUM BROMIDE SOLUTION, INJECTION 50 MG/5 ML",1,1 kali,50,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Intubasi,DRx0018540,"PROPOFOL EMULSION, INJECTION 200 MG/20 ML",1,1 kali,200,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Kateter Urine,MDVx001735,SPUIT 20 CC NIPRO,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Kateter Urine,DRx0010139,"WATER FOR INJECTION SOLUTION, INJECTION 25 ML",1,1 kali per hari,25,,- Pilih Instruksi -,,,,,FALSE
+Kateter Urine,MDVx025970,SARUNG TANGAN GAMEX LATEX SENSITIVE NO 7,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Kateter Urine,DRx0016170,IODIN POVIDON RSCM 60 ML SOLUTION 10 %WV,1,1 kali per hari,60,,- Pilih Instruksi -,,,,,FALSE
+Kateter Urine,MDVx035032,IB MED GEL LIDOCAINE 11 ML 2%,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Kateter Urine,MDVx000660,URINE BAG TERUMO,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Kateter Urine,MDVx001073,FOLEY CATHETER 2 WAY NO 16 RUSCH,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Kemoterapi,MDVx001137,VASOFIX NO 24,2,1 kali per hari,2,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,MDVx001128,VASOFIX NO 22,2,1 kali per hari,2,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,MDVx001984,BIONECTOR READY SET UNITE 0836.205/NPC FT 225,1,1 kali per hari,1,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,MDVx001634,THREE WAY STOP COCK TERUMO,1,1 kali per hari,1,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,MDVx001930,LEUKOMED IV FILM,1,1 kali per hari,1,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,MDVx002087,INTRAFIX SAFE SET,1,1 kali per hari,1,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,MDVx017946,CYTOSET INFUSION WITH 3 SAFE SITE,1,1 kali per hari,1,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,MDVx016963,SPUIT 5 CC HD NIPRO,4,1 kali per hari,4,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,TRUE
+Kemoterapi,DRx0016006,NATRIUM KLORIDA ( NACL ) SATORIA 500 ML INFUSION 0.9 %WV,1,1 kali per hari,500,IV(INFUSION),- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi,DRx0010134,NATRIUM KLORIDA ( NACL ) ECOSOL/B BRAUN 100 ML INFUSION 0.9 %WV,1,1 kali per hari,100,IV(INFUSION),- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi,DRx0016443,"RANItidine SOLUTION, INJECTION 50 MG/2 ML",1,1 kali per hari,50,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi,DRx0016495,"ONDANSETRON SOLUTION, INJECTION 8 MG/4 ML",1,1 kali per hari,8,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi,DRx0016456,"DEXAMETHASONE SOLUTION, INJECTION 5 MG/ML",2,1 kali per hari,10,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi,DRx0016463,"DIPHENhydramine SOLUTION, INJECTION 10 MG/ML",1,1 kali per hari,10,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi (Premed),DRx0016443,"RANItidine SOLUTION, INJECTION 50 MG/2 ML",1,1 kali per hari,50,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi (Premed),DRx0016495,"ONDANSETRON SOLUTION, INJECTION 8 MG/4 ML",1,1 kali per hari,8,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi (Premed),DRx0016456,"DEXAMETHASONE SOLUTION, INJECTION 5 MG/ML",2,1 kali per hari,10,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kemoterapi (Premed),DRx0016463,"DIPHENhydramine SOLUTION, INJECTION 10 MG/ML",1,1 kali per hari,10,INTRAVENOUS,- Pilih Instruksi -,,,,Pro kemoterapi,FALSE
+Kolonoskopi APC,MDVx010722,FIAPC PROBE 2200 SC OD 2.3 MM L 2.2 M,1,1 kali per hari,1,,- Pilih Instruksi -,,,,Rencana kolonoskopi APC di PESC,TRUE
+MgSO4,MDVx001147,NEEDLE NO 18 TERUMO,2,1 kali per hari,2,,,,,,,TRUE
+MgSO4,MDVx001796,SPUIT 50 CC NIPRO,2,1 kali per hari,2,,,,,,,TRUE
+MgSO4,DRx0010170,DEXTROSE OTSUKA 500 ML INFUSION 5 %WV,1,1 kali per hari,500,,,,,,,FALSE
+MgSO4,DRx0009197,"MAGNESIUM SULFAT OTSU 25 ML SOLUTION, INJECTION 20 %WV",1,1 kali per hari,25,,,,,,,FALSE
+Morfin,MDVx001734,SPUIT 20 CC JMS,2,1 kali per hari,2,,- Pilih Instruksi -,,,,"Cancer pain, VAS >9",TRUE
+Morfin,DRx0010183,"MORPHINE SOLUTION, INJECTION 10 MG/ML",2,1 kali per hari,20,INTRAVENOUS,,,,,,FALSE
+Morfin,MDVx001542,PERFUSOR TUBING WHITE,1,1 kali per hari,1,,- Pilih Instruksi -,,,,"Cancer pain, VAS >9",TRUE
+Morfin,DRx0015526,NATRIUM KLORIDA ( NACL ) OTSU 25 ML INFUSION 0.9 %WV,1,1 kali per hari,1,IV(INFUSION),- Pilih Instruksi -,,,,"Cancer pain, VAS >9",TRUE
+Morfin,MDVx036703,THREE WAY STOPCOCK TOP POINT,1,1 kali per hari,1,,- Pilih Instruksi -,,,,"Cancer pain, VAS >9",TRUE
+Morfin,MDVx020540,NEEDLE NO 18 ONEMED,2,1 kali per hari,1,,- Pilih Instruksi -,,,,"Cancer pain, VAS >9",FALSE
+NGT,MDVx001586,NGT NO 16 TERUMO,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+NGT,MDVx035032,IB MED GEL LIDOCAINE 11 ML 2%,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+NGT,MDVx001718,CATHETER TIP 50 CC TERUMO,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+NGT,MDVx000660,URINE BAG TERUMO,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Norepinefrin,MDVx001147,NEEDLE NO 18 TERUMO,2,1 kali per hari,2,,,,,,,TRUE
+Norepinefrin,MDVx002586,WING NEEDLE NO 19 JMS,2,1 kali per hari,2,,,,,,,TRUE
+Norepinefrin,MDVx036703,THREE WAY STOPCOCK TOP POINT,1,1 kali per hari,1,,,,,,,TRUE
+Norepinefrin,MDVx001542,PERFUSOR TUBING WHITE,1,1 kali per hari,1,,,,,,,TRUE
+Norepinefrin,DRx0010134,NATRIUM KLORIDA ( NACL ) ECOSOL/B BRAUN 100 ML INFUSION 0.9 %WV,2,1 kali,100,IV(INFUSION),- Pilih Instruksi -,,,,,FALSE
+Norepinefrin,MDVx001796,SPUIT 50 CC NIPRO,2,1 kali per hari,2,,,,,,,TRUE
+Norepinefrin,MDVx001728,SPUIT 10 CC BD,1,1 kali per hari,1,,,,,,,TRUE
+Norepinefrin,DRx0017707,"NOR epinefrin SOLUTION, INJECTION 4 MG/4 ML",5,5 kali per hari,20,,,,,,,FALSE
+Pungsi Ascites / Pleura,MDVx016966,KASSA KECIL STERIL HD NIPRO,3,1 kali per hari,3,,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,MDVx029294,ALKOHOL SWAB CHG 70 % VV ACTICARE,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,MDVx036703,THREE WAY STOPCOCK TOP POINT,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,MDVx030711,BLOOD TRANSFUSION SET OTSUKA,1,1 kali per hari,1,INTRAVENOUS,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,MDVx001734,SPUIT 20 CC JMS,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,MDVx016963,SPUIT 5 CC HD NIPRO,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,DRx0016365,"LIDOCAIN SOLUTION, INJECTION 2 %/2 ML",4,1 kali per hari,4,INTRAVENOUS,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,MDVx008882,SARUNG TANGAN GAMEX NO 7.5 NO POWDER,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,DRx0017677,IODIN POVIDON RSCM 200 ML SOLUTION 2 %,1,1 kali per hari,200,,- Pilih Instruksi -,,,,,FALSE
+Pungsi Ascites / Pleura,MDVx002092,IV CATHETER NO 16 FLASH LONG TERUMO,2,1 kali per hari,2,,- Pilih Instruksi -,,,,,TRUE
+Pungsi Ascites / Pleura,MDVx000162,TRANSOFIX,1,1 kali,1,,- Pilih Instruksi -,,,,,TRUE
+Somatostatin,MDVx001795,SPUIT 50 CC JMS,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Somatostatin,DRx0015526,NATRIUM KLORIDA ( NACL ) OTSU 25 ML INFUSION 0.9 %WV,1,1 kali per hari,25,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Somatostatin,DRx0020565,"SOMATOSTATIN ACETATE (gen) SOLUTION, INJECTION 3 MG",1,1 kali per hari,3,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Transfusi Darah,DRx0010134,NATRIUM KLORIDA ( NACL ) ECOSOL/B BRAUN 100 ML INFUSION 0.9 %WV,1,1 kali per hari,100,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE
+Transfusi Darah,MDVx003017,COMBO BLOOD SET,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Transfusi Darah,MDVx001728,SPUIT 10 CC BD,1,1 kali per hari,1,,- Pilih Instruksi -,,,,,TRUE
+Transfusi Darah,DRx0016463,"DIPHENhydramine SOLUTION, INJECTION 10 MG/ML",1,1 kali per hari,10,INTRAVENOUS,- Pilih Instruksi -,,,,,FALSE

@@ -1,0 +1,54 @@
+Nama Template,Kode Pemeriksaan,Nama Pemeriksaan
+Fast Track (Tanpa Anes),DPL2,"Pemeriksaan Hematologi Lengkap Tanpa LED (Hb, Leuko, Trombo, Jumlah Eri, Ht, MCV, MCH, MCHC, Hitung Jenis Leukosit)"
+Fast Track (Tanpa Anes),APTT,Pemeriksaan Activated Partial Thromboplastine Time (APTT) / Partial Thromboplastin Time with Kaolin (PTTK)
+Fast Track (Tanpa Anes),PTINR,Pemeriksaan PT dan INR
+Fast Track (Tanpa Anes),SEWAKG,Pemeriksaan Glukosa Sewaktu
+Fungsi Ginjal,UREG,Pemeriksaan Ureum Darah/ BUN Darah
+Fungsi Ginjal,EGFRAG,Pemeriksaan Kreatinin Darah
+Fungsi Hepar,SGOTG,Pemeriksaan SGOT (AST)
+Fungsi Hepar,SGPTG,Pemeriksaan SGPT (ALT)
+Pasbar Poli (dengan Anes),DPL2,"Pemeriksaan Hematologi Lengkap Tanpa LED (Hb, Leuko, Trombo, Jumlah Eri, Ht, MCV, MCH, MCHC, Hitung Jenis Leukosit)"
+Pasbar Poli (dengan Anes),ELECTG,"Pemeriksaan Elektrolit Darah (Na, K, Cl)"
+Pasbar Poli (dengan Anes),APTT,Pemeriksaan Activated Partial Thromboplastine Time (APTT) / Partial Thromboplastin Time with Kaolin (PTTK)
+Pasbar Poli (dengan Anes),PTINR,Pemeriksaan PT dan INR
+Pasbar Poli (dengan Anes),SEWAKG,Pemeriksaan Glukosa Sewaktu
+Pasbar Poli (dengan Anes),BILIG,"Pemeriksaan Bilirubin Total, Direk, dan Indirek"
+Pasbar Poli (dengan Anes),UREG,Pemeriksaan Ureum Darah/ BUN Darah
+Pasbar Poli (dengan Anes),EGFRAG,Pemeriksaan Kreatinin Darah
+Pasbar Poli (dengan Anes),SGOTG,Pemeriksaan SGOT (AST)
+Pasbar Poli (dengan Anes),SGPTG,Pemeriksaan SGPT (ALT)
+Perburukan,DPL2,"Pemeriksaan Hematologi Lengkap Tanpa LED (Hb, Leuko, Trombo, Jumlah Eri, Ht, MCV, MCH, MCHC, Hitung Jenis Leukosit)"
+Perburukan,LACTIC,Pemeriksaan Lactat/ Laktat (Asam Laktat)
+Perburukan,PROCAL,Pemeriksaan Procalcitonin (PCT)
+Perburukan,ASTRUP,Analisis Gas Darah
+Perburukan,BILIG,"Pemeriksaan Bilirubin Total, Direk, dan Indirek"
+Perburukan,SGOTG,Pemeriksaan SGOT (AST)
+Perburukan,SGPTG,Pemeriksaan SGPT (ALT)
+Perburukan,ALBG,Pemeriksaan Albumin (ALB)
+Perburukan,APTT,Pemeriksaan Activated Partial Thromboplastine Time (APTT) / Partial Thromboplastin Time with Kaolin (PTTK)
+Perburukan,PTINR,Pemeriksaan PT dan INR
+Perburukan,DDIM-T,Pemeriksaan D-Dimer / D-Dimer Kuantitatif
+Perburukan,UREG,Pemeriksaan Ureum Darah/ BUN Darah
+Perburukan,EGFRAG,Pemeriksaan Kreatinin Darah
+Perburukan,ELECTG,"Pemeriksaan Elektrolit Darah (Na, K, Cl)"
+Perburukan,CA,Pemeriksaan Calsium Darah/ Kalsium
+Perburukan,MG,Pemeriksaan Magnesium Total
+Perburukan,PH,Pemeriksaan Fosfat Inorganik/ Phosphat Anorganik/Fosfor Darah
+STEMI,DPL2,"Pemeriksaan Hematologi Lengkap Tanpa LED (Hb, Leuko, Trombo, Jumlah Eri, Ht, MCV, MCH, MCHC, Hitung Jenis Leukosit)"
+STEMI,APTT,Pemeriksaan Activated Partial Thromboplastine Time (APTT) / Partial Thromboplastin Time with Kaolin (PTTK)
+STEMI,PTINR,Pemeriksaan PT dan INR
+STEMI,PROCAL,Pemeriksaan Procalcitonin (PCT)
+STEMI,DDIM-T,Pemeriksaan D-Dimer / D-Dimer Kuantitatif
+STEMI,SGOTG,Pemeriksaan SGOT (AST)
+STEMI,SGPTG,Pemeriksaan SGPT (ALT)
+STEMI,UREG,Pemeriksaan Ureum Darah/ BUN Darah
+STEMI,EGFRAG,Pemeriksaan Kreatinin Darah
+STEMI,ALBG,Pemeriksaan Albumin (ALB)
+STEMI,ELECTG,"Pemeriksaan Elektrolit Darah (Na, K, Cl)"
+STEMI,CA,Pemeriksaan Calsium Darah/ Kalsium
+STEMI,MG,Pemeriksaan Magnesium Total
+STEMI,PH,Pemeriksaan Fosfat Inorganik/ Phosphat Anorganik/Fosfor Darah
+STEMI,HBV,Pemeriksaan HBsAg Kualititatif
+STEMI,HCV,Pemeriksaan Anti HCV Total
+STEMI,HIV,Pemeriksaan Anti HIV Penyaring/ HIV Screening
+STEMI,UL,Pemeriksaan Urinalisis Otomatis
