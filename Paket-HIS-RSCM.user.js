@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Script HIS RSCM
 // @namespace    https://github.com/gilbertlazarus61/his-rscm-scripts
-// @version      1.1.0
+// @version      1.1.1
 // @description  Panel CPOE Laboratorium PK, CPOE Resep Rajal dan CPOE Instruksi Farmakologis Ranap.
 // @author       Gilbert Lazarus
 // @homepageURL  https://github.com/gilbertlazarus61/script-his-rscm
@@ -777,6 +777,42 @@ if (document.body) {
         return Boolean(findHisDialog());
     }
 
+    const initializedPhoneApprovals = new WeakMap();
+
+    function applyPhoneApproval(form) {
+        if (!form || hasHisDialog()) return;
+        const { approval, admission, visit } = form;
+        const prior = initializedPhoneApprovals.get(approval);
+        if (prior?.admission === admission && prior.visit === visit) return;
+
+        const widget = approval.selectize;
+        const phoneOption = widget?.options?.by_phone;
+        if (!phoneOption || approval.disabled || widget.isDisabled || widget.isLocked || phoneOption.disabled) return;
+        const labelField = widget.settings?.labelField ?? 'text';
+        if (normalizeLabel(phoneOption[labelField]) !== 'BY PHONE DPJP') return;
+
+        const alreadySelected = String(widget.getValue()) === 'by_phone';
+        initializedPhoneApprovals.set(approval, { admission, visit });
+        if (alreadySelected) return;
+
+        // Keep the native change event so HIS updates its dependent fields.
+        selectOption(approval, 'by_phone', 'Approve By');
+        const popup = findHisDialog();
+        if (!popup) return;
+
+        // Acknowledge only the exact informational notice opened by this change.
+        const content = normalize(popup.querySelector('#swal2-content')?.textContent);
+        const title = normalize(popup.querySelector('.swal2-title')?.textContent);
+        const confirm = popup.querySelector('.swal2-actions .swal2-confirm');
+        const notice = 'JIKA APPROVE BY PHONE ATAU BY KONSULEN, MAKA OBAT AKAN TERKIRIM LANGSUNG KE FARMASI';
+        if (activeForm()?.approval === approval && String(widget.getValue()) === 'by_phone' &&
+            title === 'INFO' && content === notice && popup.querySelector('.swal2-icon.swal2-info') &&
+            !visible(popup.querySelector('.swal2-actions .swal2-cancel')) &&
+            visible(confirm) && !confirm.disabled && normalize(confirm.textContent) === 'OK') {
+            confirm.click();
+        }
+    }
+
     async function addRow(form) {
         requireForm(form);
         const old = new Set(draftRows(form).map((row) => row.root));
@@ -994,6 +1030,10 @@ if (document.body) {
             load.disabled = busy || !form || !templates.length;
             reset.disabled = busy || !form || !form.items.querySelector('.tbl_input_multi');
             picker.disabled = sync.disabled = importer.disabled = busy;
+            if (!busy) {
+                try { applyPhoneApproval(form); }
+                catch (error) { status.textContent = error.message; }
+            }
         }
 
         async function run(work) {
