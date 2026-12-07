@@ -4,7 +4,7 @@ Paket ini menambahkan panel bantu untuk **CPOE Laboratorium PK, CPOE Resep Rajal
 
 ## Dukung pengembang
 
-Dukung pengembang via [Trakteer](https://trakteer.id/gilbert_lazarus/tip) jika Anda menyukai konten ini. Dukungan bersifat sukarela dan akan digunakan untuk pengembangan konten ini.
+Dukung pengembang via [Trakteer](https://trakteer.id/gilbert_lazarus/gift) jika Anda menyukai konten ini. Dukungan bersifat sukarela dan akan digunakan untuk pengembangan konten ini.
 
 Untuk saran dan masukan, hubungi [WhatsApp](https://wa.me/628159896965) atau [drgilbertlazarus@gmail.com](mailto:drgilbertlazarus@gmail.com). Saat melaporkan kendala, sebutkan menu yang dibuka dan pesan yang muncul.
 
