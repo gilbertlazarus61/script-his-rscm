@@ -1984,7 +1984,7 @@ function mountSupportPanel() {
                 <strong>Dukung pengembang</strong>
                 <button type="button" class="hide">-</button>
             </header>
-            <p>Dukung pengembang via <a href="https://trakteer.id/gilbert_lazarus/tip" target="_blank" rel="noopener noreferrer">Trakteer</a> jika Anda menyukai konten ini.</p>
+            <p>Dukung pengembang via <a href="https://trakteer.id/gilbert_lazarus/gift" target="_blank" rel="noopener noreferrer">Trakteer</a> jika Anda menyukai konten ini.</p>
         </section>
     `;
     const tab = root.querySelector('.tab');
